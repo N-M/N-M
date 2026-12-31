@@ -5,8 +5,11 @@ Software engineer based in Belgrade, working on WordPress plugins and SaaS produ
 These days I focus on applied AI: building agents and MCP integrations, bringing LLMs into real products, and making AI-assisted development part of everyday engineering.
 
 **Backend:** PHP (Symfony, Laravel, Slim) · MySQL, PostgreSQL
+
 **Frontend:** JavaScript (Vue, React)
+
 **AI:** LLM integrations · MCP · AI agents
+
 **Infrastructure:** Docker · Cloudflare · CI/CD
 
 
